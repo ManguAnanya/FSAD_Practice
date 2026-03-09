@@ -4,3 +4,5 @@ Java Sample Notes
 2. Programs start from the main() method.
 3. System.out.println() is used to print output.
 4. Java is object-oriented.
+
+Bugs fixed.
